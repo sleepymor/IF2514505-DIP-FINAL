@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wanam AOI - Merauke Food Estate",
+        "description": "Area of Interest for land clearing detection (2024-2026)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [139.050178, -7.550379],
+            [139.050178, -7.368596],
+            [139.232825, -7.368596],
+            [139.232825, -7.550379],
+            [139.050178, -7.550379]
+          ]
+        ]
+      }
+    }
+  ]
+}
