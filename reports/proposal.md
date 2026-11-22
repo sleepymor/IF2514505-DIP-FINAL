@@ -5,7 +5,8 @@
 **Group size:** 3 students  
 **Weight:** 5% of final grade  
 **Max length:** 2 pages  
-**Date:** 22 November 2026
+**Date:** 22 November 2026  
+**Google Doc:** https://docs.google.com/document/d/1sZK0_6mUFePqw0F2FLdpXy4joRFK2S_sK2W6BqARCzc/edit?usp=drivesdk
 
 ---
 
