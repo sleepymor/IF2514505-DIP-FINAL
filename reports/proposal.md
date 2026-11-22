@@ -11,14 +11,14 @@
 
 ## 1. Theme
 
-**Food Estate Land Clearing (Merauke)** — Theme #6 from the brief.  
-Measuring the area of land cleared between 2024 and 2026 and analyzing patch shapes in the Merauke Food Estate area using Sentinel-2 / Landsat imagery with NDVI and NDWI indices.
+**Food Estate Land Clearing (Wanam, Merauke)** — Theme #6 from the brief.  
+Measuring the area of land cleared between 2024 and 2026 and analyzing patch shapes in the Wanam area, Merauke Food Estate, using Sentinel-2 / Landsat imagery with NDVI and NDWI indices.
 
 ---
 
 ## 2. Research Question
 
-> How many hectares of land have been cleared in the Food Estate Merauke area between 2024 and 2026, and what are the characteristics (shape, size distribution) of the cleared patches?
+> How many hectares of land have been cleared in the **Wanam area, Merauke** between 2024 and 2026, and what are the characteristics (shape, size distribution) of the cleared patches?
 
 ---
 
@@ -40,11 +40,11 @@ Measuring the area of land cleared between 2024 and 2026 and analyzing patch sha
 
 ## 4. Area of Interest (AOI)
 
-**Location:** Food Estate Merauke, South Papua, Indonesia  
+**Location:** Wanam area, Merauke Food Estate, South Papua, Indonesia  
 **Size:** Within ±20 × 20 km constraint  
-**File:** `data/ground_truth/aoi_merauke.geojson` (to be created)
+**File:** `data/ground_truth/aoi_wanam.geojson` (to be created)
 
-A GeoJSON polygon defining the AOI boundary will be prepared by Anggota 1 during Image Acquisition (Stage 1).
+A GeoJSON polygon defining the Wanam AOI boundary will be prepared by Anggota 1 during Image Acquisition (Stage 1).
 
 ---
 
@@ -91,7 +91,7 @@ At least two algorithms will be implemented from definition (e.g., Otsu threshol
 
 ## 8. Expected Output
 
-- Preprocessed before/after satellite imagery of Merauke Food Estate
+- Preprocessed before/after satellite imagery of Wanam area, Merauke Food Estate
 - NDVI and NDWI maps
 - Change detection map showing cleared land
 - Segmented patches with area estimates (hectares)
