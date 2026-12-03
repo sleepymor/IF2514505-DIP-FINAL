@@ -55,9 +55,9 @@ Sebuah poligon GeoJSON yang menentukan batas AOI Wanam sudah disiapkan oleh Angg
 |-------|-----------|------------------|
 | 1. Image Acquisition | Unduh citra Sentinel-2/Landsat, crop ke AOI, catat tanggal dan channel | Anggota 1 |
 | 2. Dataset Exploration | Statistik channel, histogram, deteksi cloud/piksel kosong, perbandingan temporal | Anggota 1 |
-| 3. Preprocessing | Cropping AOI, alignment resolusi, cloud masking (SCL), contrast stretching, normalisasi temporal | Anggota 1 |
+| 3. Preprocessing | Cropping AOI, alignment resolusi, cloud masking (SCL), contrast stretching, normalisasi temporal | Anggota 2 |
 | 4. Processing & Segmentation | Komputasi NDVI/NDWI, change detection, thresholding (Otsu vs Adaptive), pembersihan morfologi | Anggota 2 |
-| 5. Feature Extraction | Luas, keliling, kompaktitas, rata-rata spektral, tekstur (GLCM/LBP) | Anggota 2 & 3 |
+| 5. Feature Extraction | Luas, keliling, kompaktitas, rata-rata spektral, tekstur (GLCM/LBP) | Anggota 3 |
 | 6. Representation & Description | Kontur, peta hasil di atas citra, tabel atribut dalam satuan fisik (ha, km, m) | Anggota 3 |
 | 7. Analysis & Discussion | IoU, presisi, recall vs ground truth (100–200 titik), analisis error, kaitan dengan isu nyata | Anggota 3 |
 
