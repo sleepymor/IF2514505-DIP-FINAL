@@ -46,10 +46,14 @@ TubesPCD/
 ├── models/
 │   └── cnn_segmentation.py # Model CNN (bonus)
 ├── notebooks/
-│   └── pipeline.ipynb  # Notebook reprodusibel
+│   ├── 01_eda_inventory.ipynb          # Audit data dan inventaris scene
+│   ├── 02_eda_radiometri_indeks.ipynb  # Statistik band, NDVI, NDWI
+│   ├── 03_eda_cloud_temporal.ipynb     # Kualitas awan, haze, pasangan temporal
+│   └── pipeline.ipynb                  # Notebook reprodusibel pipeline
 ├── reports/
 │   ├── proposal.md     # Proposal W12 (maks 2 halaman)
 │   ├── progress.md     # Progress W14
+│   ├── eda/            # Tabel dan figure hasil EDA (tables/, figures/)
 │   └── final_report.md # Laporan akhir W15 (maks 15 halaman, Harvard style)
 ├── slides/
 │   ├── progress_slides.md # W14 (maks 8 slide)

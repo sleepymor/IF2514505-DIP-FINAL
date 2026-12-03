@@ -12,9 +12,8 @@ venv/
 .ipynb_checkpoints/
 
 # Data (large satellite imagery - use Git LFS or exclude)
-data/raw/*.tif
-data/raw/*.zip
-data/processed/*.tif
+data/raw/*
+data/processed/*
 
 # OS
 .DS_Store

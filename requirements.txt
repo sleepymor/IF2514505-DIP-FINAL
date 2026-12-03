@@ -11,6 +11,9 @@ shapely>=2.0.0
 pandas>=2.1.0
 tqdm>=4.65.0
 
+# Notebook EDA (tahap 2)
+jupyter>=1.0.0
+nbconvert>=7.0.0
+
 # Opsional: untuk model CNN bonus (Anggota 3)
-# tensorflow>=2.13.0
 # torch>=2.0.0

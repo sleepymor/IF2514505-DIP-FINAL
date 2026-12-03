@@ -1,0 +1,11 @@
+scene_id,date,n_tiff,bands,n_bands,missing_bands,has_scl,has_true_color,has_ndvi_preview,has_ndwi_preview,size_mb
+Wanam01_2024-10-21,2024-10-21,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,102.61
+Wanam01_2024-10-26,2024-10-26,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,106.55
+Wanam01_2025-11-25,2025-11-25,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,115.16
+Wanam01_2026-07-13,2026-07-13,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,100.64
+Wanam01_2026-07-23,2026-07-23,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,100.99
+Wanam01_2026-07-28,2026-07-28,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,102.31
+Wanam01_2026-07-30,2026-07-30,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,112.8
+Wanam01_2026-08-12,2026-08-12,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,84.6
+Wanam01_2026-08-17,2026-08-17,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,102.25
+Wanam01_2026-10-11,2026-10-11,11,"B02,B03,B04,B05,B06,B07,B08",7,,True,True,True,True,101.12
