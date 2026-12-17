@@ -59,14 +59,14 @@ Sebuah poligon GeoJSON yang menentukan batas AOI Wanam sudah disiapkan oleh Angg
 | 4. Processing & Segmentation | Komputasi NDVI/NDWI, change detection, thresholding (Otsu vs Adaptive), pembersihan morfologi | Anggota 2 |
 | 5. Feature Extraction | Luas, keliling, kompaktitas, rata-rata spektral, tekstur (GLCM/LBP) | Anggota 3 |
 | 6. Representation & Description | Kontur, peta hasil di atas citra, tabel atribut dalam satuan fisik (ha, km, m) | Anggota 3 |
-| 7. Analysis & Discussion | IoU, presisi, recall vs ground truth (100–200 titik), analisis error, kaitan dengan isu nyata | Anggota 3 |
+| 7. Analysis & Discussion | IoU, presisi, recall vs ground truth (100–200 titik), analisis error, kaitan dengan isu nyata | ALL |
 
 **Algoritma inti dari scratch (minimal 2):**  
 Minimal dua algoritma akan diimplementasi dari definisi (misal: thresholding Otsu, Chain Code, atau GLCM) dan dibandingkan dengan hasil library (OpenCV / scikit-image).
 
 **Ground truth:** 100–200 titik atau poligon yang sudah dilabeli untuk evaluasi akurasi (IoU, presisi, recall).
 
-**Bonus:** Model CNN kecil (U-Net atau serupa) untuk perbandingan klasifikasi/segmentasi, jika waktu memungkinkan (Anggota 3).
+**Bonus:** Model CNN kecil (U-Net atau serupa) untuk perbandingan klasifikasi/segmentasi, jika waktu memungkinkan (ALL).
 
 ---
 
@@ -74,7 +74,7 @@ Minimal dua algoritma akan diimplementasi dari definisi (misal: thresholding Ots
 
 - **Anggota 1:** Pengumpulan data, preprocessing, komputasi NDVI/NDWI, change detection
 - **Anggota 2:** Algoritma DIP inti (thresholding, segmentasi, edge detection, morfologi, ekstraksi fitur dari scratch)
-- **Anggota 3:** Integrasi model deep learning (bonus), visualisasi, estimasi luas, penulisan laporan, presentasi, manajemen repository
+- **Anggota 3:** Ekstraksi Fitur dan Representasi
 
 ---
 

@@ -1,0 +1,28 @@
+{
+  "n_gt_points": 150,
+  "gt_reviewed": false,
+  "prevalence_cleared_points": 0.3153846153846154,
+  "area_estimate_ha": 1662.2674383856836,
+  "area_estimate_ci_low_ha": 742.7822694587422,
+  "area_estimate_ci_high_ha": 2581.752607312625,
+  "area_estimate_se_ha": 469.13370662916424,
+  "analysis_area_ha": 38139.18120679699,
+  "reference_area_ha": 1159.3713806745977,
+  "best_method": "otsu",
+  "best_method_point_f1": 0.6213502847240898,
+  "best_method_point_iou": 0.4506948196045132,
+  "best_method_point_iou_ci": [
+    0.2717310574481725,
+    0.6296585817608539
+  ],
+  "best_method_point_precision": 0.5554171882535915,
+  "best_method_point_recall": 0.7050456467438203,
+  "dominant_fp_cause": "kekeringan_musiman",
+  "dominant_fn_cause": "ambang_terlalu_tinggi",
+  "optimal_threshold": 0.34,
+  "average_precision": 0.8734008504658073,
+  "mcnemar_p_value": 0.010097314647507216,
+  "method_agreement_percent": 96.98208807531414,
+  "pixel_area_m2": 100.05362508518641,
+  "pixel_size_m": 10.002680894899447
+}

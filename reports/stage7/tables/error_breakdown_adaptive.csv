@@ -1,0 +1,12 @@
+error_type,cause,pixels,area_ha,percent
+FP,kekeringan_musiman,51599,516.2667,74.189792
+FP,salah_deteksi_lain,11148,111.539781,16.028756
+FP,tepi_berlebih,5812,58.151167,8.356578
+FP,ambang_terlalu_rendah,968,9.685191,1.391804
+FP,tanah_basah_genangan,23,0.230123,0.03307
+FP,awan_bayangan,0,0.0,0.0
+FN,sinyal_lemah_lain,44798,448.22023,77.130215
+FN,tepi_terpotong,12669,126.757938,21.812641
+FN,objek_kecil,614,6.143293,1.057144
+FN,regrowth_vegetasi,0,0.0,0.0
+FN,ambang_terlalu_tinggi,0,0.0,0.0

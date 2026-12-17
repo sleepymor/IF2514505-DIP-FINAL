@@ -33,33 +33,60 @@ TubesPCD/
 ├── AGENTS.md
 ├── data/
 │   ├── raw/            # Citra satelit asli (before/after)
-│   ├── processed/      # Hasil preprocessing (crop, correction, NDVI, NDWI)
-│   └── ground_truth/   # Titik/poligon terlabel untuk evaluasi
+│   ├── processed/      # Hasil preprocessing, segmentasi, stage7 (crop, NDVI, NDWI, mask)
+│   └── ground_truth/   # AOI (aoi_wanam.geojson) + 150 titik GT (gt_points_wanam.geojson)
 ├── src/
-│   ├── acquisition.py  # Image Acquisition
-│   ├── exploration.py  # Dataset Exploration (statistik, histogram)
-│   ├── preprocessing.py# Preprocessing (cropping, cloud masking, normalisasi)
-│   ├── segmentation.py # Processing & Segmentation (Otsu, Adaptive, morfologi)
-│   ├── features.py     # Feature Extraction (luas, keliling, GLCM, dll)
-│   ├── representation.py # Representasi & Deskripsi (kontur, peta, tabel atribut)
-│   └── analysis.py     # Analisis & Diskusi (IoU, presisi, recall, error analysis)
-├── models/
-│   └── cnn_segmentation.py # Model CNN (bonus)
+│   ├── acquisition.py   # Image Acquisition
+│   ├── exploration.py   # Dataset Exploration (statistik, histogram)
+│   ├── preprocessing.py # Preprocessing (cropping, cloud masking, normalisasi)
+│   ├── segmentation.py  # Processing & Segmentation (Otsu, Adaptive, morfologi)
+│   ├── features.py      # Feature Extraction (luas, keliling, GLCM, dll)
+│   ├── representation.py# Representasi & Deskripsi (kontur, peta, tabel atribut)
+│   └── analysis.py      # Analisis & Diskusi (IoU, presisi, recall, error analysis)
+├── tests/
+│   ├── test_stage3_4.py
+│   ├── test_stage5_6.py
+│   └── test_stage7.py
 ├── notebooks/
 │   ├── 01_eda_inventory.ipynb          # Audit data dan inventaris scene
 │   ├── 02_eda_radiometri_indeks.ipynb  # Statistik band, NDVI, NDWI
 │   ├── 03_eda_cloud_temporal.ipynb     # Kualitas awan, haze, pasangan temporal
-│   └── pipeline.ipynb                  # Notebook reprodusibel pipeline
+│   ├── 04_preprocessing_segmentation.ipynb # Tahap 3 & 4
+│   ├── 05_features_representation.ipynb    # Tahap 5 & 6
+│   └── 06_analysis_discussion.ipynb        # Tahap 7 (evaluasi, error, diskusi)
 ├── reports/
-│   ├── proposal.md     # Proposal W12 (maks 2 halaman)
-│   ├── progress.md     # Progress W14
-│   ├── eda/            # Tabel dan figure hasil EDA (tables/, figures/)
-│   └── final_report.md # Laporan akhir W15 (maks 15 halaman, Harvard style)
-├── slides/
-│   ├── progress_slides.md # W14 (maks 8 slide)
-│   └── final_slides.md    # W16 (15 menit)
+│   ├── proposal.md               # Proposal W12 (maks 2 halaman)
+│   ├── bibliography.md
+│   ├── technical_documentation.md
+│   ├── eda/                      # Tabel dan figure hasil EDA
+│   ├── stage3_4/                 # Keluaran Tahap 3 & 4
+│   ├── stage5_6/                 # Keluaran Tahap 5 & 6
+│   └── stage7/{tables,figures}/  # Keluaran Tahap 7 (CSV, JSON, PNG, lembar review GT)
 └── logs/
     └── contribution.md # Contribution log / peer review (terus-menerus)
+```
+
+### Status Implementasi
+
+| Tahap | Modul | Notebook | Status |
+|-------|-------|----------|--------|
+| 1–2 | `acquisition.py`, `exploration.py` | `01`–`03` | Selesai |
+| 3–4 | `preprocessing.py`, `segmentation.py` | `04` | Selesai + `tests/test_stage3_4.py` |
+| 5–6 | `features.py`, `representation.py` | `05` | Selesai + `tests/test_stage5_6.py` |
+| 7 | `analysis.py` | `06` | Selesai + `tests/test_stage7.py`; GT 150 titik (label aturan referensi, lembar review tersedia) |
+
+### Cara Menjalankan
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate            # Windows (Linux/macOS: source .venv/bin/activate)
+pip install -r requirements.txt
+
+# Jalankan notebook secara berurutan (01 → 06), atau hanya Tahap 7:
+jupyter nbconvert --to notebook --execute --inplace notebooks/06_analysis_discussion.ipynb
+
+# Pengujian unit (tanpa data mentah):
+python -m unittest tests/test_stage7.py -v
 ```
 
 ---

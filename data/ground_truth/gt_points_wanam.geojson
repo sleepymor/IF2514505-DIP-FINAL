@@ -1,0 +1,4225 @@
+{
+  "type": "FeatureCollection",
+  "name": "wanam_ground_truth_points",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "n_points": 150,
+    "label_source": [
+      "rule"
+    ],
+    "classes": [
+      "cleared",
+      "intact",
+      "water",
+      "not_assessable"
+    ],
+    "protocol": "Stratified random sampling pada loss_score + pelabelan aturan referensi independen, diverifikasi visual pada chip before/after/dNDVI."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.132019,
+          -7.489867
+        ]
+      },
+      "properties": {
+        "point_id": 1,
+        "row": 1361,
+        "col": 910,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.27818813920021057,
+        "ndvi_after": 0.6661044955253601,
+        "delta_ndvi": 0.38791635632514954,
+        "delta_ndwi": -0.2612372636795044,
+        "brightness_after": 0.03495347127318382,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.051481,
+          -7.470363
+        ]
+      },
+      "properties": {
+        "point_id": 2,
+        "row": 1142,
+        "col": 14,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6511626839637756,
+        "ndvi_after": 0.7234048247337341,
+        "delta_ndvi": 0.0722421407699585,
+        "delta_ndwi": -0.032366931438446045,
+        "brightness_after": 0.027652189135551453,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.126446,
+          -7.452728
+        ]
+      },
+      "properties": {
+        "point_id": 3,
+        "row": 944,
+        "col": 848,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.45730552077293396,
+        "ndvi_after": 0.6001334190368652,
+        "delta_ndvi": 0.14282789826393127,
+        "delta_ndwi": -0.08552485704421997,
+        "brightness_after": 0.044538695365190506,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.097593,
+          -7.521126
+        ]
+      },
+      "properties": {
+        "point_id": 4,
+        "row": 1712,
+        "col": 527,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.37841352820396423,
+        "ndvi_after": 0.4608132243156433,
+        "delta_ndvi": 0.08239969611167908,
+        "delta_ndwi": -0.02264636754989624,
+        "brightness_after": 0.05738813802599907,
+        "loss_score": 0.0,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.116918,
+          -7.394385
+        ]
+      },
+      "properties": {
+        "point_id": 5,
+        "row": 289,
+        "col": 742,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6847871541976929,
+        "ndvi_after": 0.7628298401832581,
+        "delta_ndvi": 0.07804268598556519,
+        "delta_ndwi": -0.030522465705871582,
+        "brightness_after": 0.03217657282948494,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.103345,
+          -7.395454
+        ]
+      },
+      "properties": {
+        "point_id": 6,
+        "row": 301,
+        "col": 591,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7794466614723206,
+        "ndvi_after": 0.8098574876785278,
+        "delta_ndvi": 0.030410826206207275,
+        "delta_ndwi": -0.023037970066070557,
+        "brightness_after": 0.026805028319358826,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.158984,
+          -7.414249
+        ]
+      },
+      "properties": {
+        "point_id": 7,
+        "row": 512,
+        "col": 1210,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7442702054977417,
+        "ndvi_after": 0.7605088949203491,
+        "delta_ndvi": 0.016238689422607422,
+        "delta_ndwi": 0.009383082389831543,
+        "brightness_after": 0.028577005490660667,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.106761,
+          -7.514981
+        ]
+      },
+      "properties": {
+        "point_id": 8,
+        "row": 1643,
+        "col": 629,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8062102198600769,
+        "ndvi_after": 0.8205360770225525,
+        "delta_ndvi": 0.014325857162475586,
+        "delta_ndwi": 0.0052904486656188965,
+        "brightness_after": 0.026532143354415894,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.103435,
+          -7.509371
+        ]
+      },
+      "properties": {
+        "point_id": 9,
+        "row": 1580,
+        "col": 592,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.26923075318336487,
+        "ndvi_after": 0.5013889670372009,
+        "delta_ndvi": 0.23215821385383606,
+        "delta_ndwi": -0.16250434517860413,
+        "brightness_after": 0.032850731164216995,
+        "loss_score": 0.0,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.114491,
+          -7.496636
+        ]
+      },
+      "properties": {
+        "point_id": 10,
+        "row": 1437,
+        "col": 715,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.764659583568573,
+        "ndvi_after": 0.8322044014930725,
+        "delta_ndvi": 0.06754481792449951,
+        "delta_ndwi": -0.04610174894332886,
+        "brightness_after": 0.02545667625963688,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.07611,
+          -7.402135
+        ]
+      },
+      "properties": {
+        "point_id": 11,
+        "row": 376,
+        "col": 288,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7428461909294128,
+        "ndvi_after": 0.7630327939987183,
+        "delta_ndvi": 0.02018660306930542,
+        "delta_ndwi": -0.014003455638885498,
+        "brightness_after": 0.03020571917295456,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.115749,
+          -7.41799
+        ]
+      },
+      "properties": {
+        "point_id": 12,
+        "row": 554,
+        "col": 729,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8784314393997192,
+        "ndvi_after": 0.8857342600822449,
+        "delta_ndvi": 0.007302820682525635,
+        "delta_ndwi": -0.003886580467224121,
+        "brightness_after": 0.022728795185685158,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.120423,
+          -7.544992
+        ]
+      },
+      "properties": {
+        "point_id": 13,
+        "row": 1980,
+        "col": 781,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.5990098714828491,
+        "ndvi_after": 0.7588364481925964,
+        "delta_ndvi": 0.15982657670974731,
+        "delta_ndwi": -0.08498746156692505,
+        "brightness_after": 0.025339869782328606,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.160243,
+          -7.467513
+        ]
+      },
+      "properties": {
+        "point_id": 14,
+        "row": 1110,
+        "col": 1224,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.24675998091697693,
+        "ndvi_after": 0.47774481773376465,
+        "delta_ndvi": 0.23098483681678772,
+        "delta_ndwi": -0.13543197512626648,
+        "brightness_after": 0.05765243247151375,
+        "loss_score": 0.0,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.229904,
+          -7.517742
+        ]
+      },
+      "properties": {
+        "point_id": 15,
+        "row": 1674,
+        "col": 1999,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7017188668251038,
+        "ndvi_after": 0.7184654474258423,
+        "delta_ndvi": 0.016746580600738525,
+        "delta_ndwi": 0.023663341999053955,
+        "brightness_after": 0.02616559900343418,
+        "loss_score": 0.0,
+        "scl_after": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.229454,
+          -7.508658
+        ]
+      },
+      "properties": {
+        "point_id": 16,
+        "row": 1572,
+        "col": 1994,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7243932485580444,
+        "ndvi_after": 0.7859295606613159,
+        "delta_ndvi": 0.061536312103271484,
+        "delta_ndwi": -0.05509638786315918,
+        "brightness_after": 0.02551424689590931,
+        "loss_score": 0.0,
+        "scl_after": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.208331,
+          -7.443376
+        ]
+      },
+      "properties": {
+        "point_id": 17,
+        "row": 839,
+        "col": 1759,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6569282412528992,
+        "ndvi_after": 0.6951382756233215,
+        "delta_ndvi": 0.03821003437042236,
+        "delta_ndwi": -0.02294135093688965,
+        "brightness_after": 0.03188641741871834,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.063526,
+          -7.502157
+        ]
+      },
+      "properties": {
+        "point_id": 18,
+        "row": 1499,
+        "col": 148,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6059938669204712,
+        "ndvi_after": 0.686421811580658,
+        "delta_ndvi": 0.08042794466018677,
+        "delta_ndwi": -0.07590359449386597,
+        "brightness_after": 0.03241207078099251,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.13085,
+          -7.448275
+        ]
+      },
+      "properties": {
+        "point_id": 19,
+        "row": 894,
+        "col": 897,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8565114736557007,
+        "ndvi_after": 0.8844736218452454,
+        "delta_ndvi": 0.027962148189544678,
+        "delta_ndwi": -0.030108630657196045,
+        "brightness_after": 0.01871316507458687,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.089413,
+          -7.453619
+        ]
+      },
+      "properties": {
+        "point_id": 20,
+        "row": 954,
+        "col": 436,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8190552592277527,
+        "ndvi_after": 0.8491115570068359,
+        "delta_ndvi": 0.030056297779083252,
+        "delta_ndwi": -0.06311160326004028,
+        "brightness_after": 0.01988147757947445,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.220646,
+          -7.454242
+        ]
+      },
+      "properties": {
+        "point_id": 21,
+        "row": 961,
+        "col": 1896,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8298507332801819,
+        "ndvi_after": 0.8313754200935364,
+        "delta_ndvi": 0.0015246868133544922,
+        "delta_ndwi": 0.023061513900756836,
+        "brightness_after": 0.022205403074622154,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.195747,
+          -7.474014
+        ]
+      },
+      "properties": {
+        "point_id": 22,
+        "row": 1183,
+        "col": 1619,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8997561931610107,
+        "ndvi_after": 0.9385923743247986,
+        "delta_ndvi": 0.03883618116378784,
+        "delta_ndwi": -0.020157039165496826,
+        "brightness_after": 0.019197070971131325,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.180467,
+          -7.455311
+        ]
+      },
+      "properties": {
+        "point_id": 23,
+        "row": 973,
+        "col": 1449,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.693081796169281,
+        "ndvi_after": 0.7760798335075378,
+        "delta_ndvi": 0.08299803733825684,
+        "delta_ndwi": -0.05782681703567505,
+        "brightness_after": 0.024561233818531036,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.094536,
+          -7.46493
+        ]
+      },
+      "properties": {
+        "point_id": 24,
+        "row": 1081,
+        "col": 493,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.5390625,
+        "ndvi_after": 0.7127808332443237,
+        "delta_ndvi": 0.17371833324432373,
+        "delta_ndwi": -0.08884996175765991,
+        "brightness_after": 0.03118828497827053,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.065773,
+          -7.507679
+        ]
+      },
+      "properties": {
+        "point_id": 25,
+        "row": 1561,
+        "col": 173,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.341848224401474,
+        "ndvi_after": 0.3844446539878845,
+        "delta_ndvi": 0.04259642958641052,
+        "delta_ndwi": -0.007560789585113525,
+        "brightness_after": 0.05383912846446037,
+        "loss_score": 0.0,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.221904,
+          -7.534484
+        ]
+      },
+      "properties": {
+        "point_id": 26,
+        "row": 1862,
+        "col": 1910,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8407078981399536,
+        "ndvi_after": 0.8498632311820984,
+        "delta_ndvi": 0.009155333042144775,
+        "delta_ndwi": -0.01400059461593628,
+        "brightness_after": 0.031929340213537216,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.171388,
+          -7.499486
+        ]
+      },
+      "properties": {
+        "point_id": 27,
+        "row": 1469,
+        "col": 1348,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.9241296648979187,
+        "ndvi_after": 0.9387885332107544,
+        "delta_ndvi": 0.014658868312835693,
+        "delta_ndwi": -0.03522735834121704,
+        "brightness_after": 0.020861903205513954,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.16995,
+          -7.491203
+        ]
+      },
+      "properties": {
+        "point_id": 28,
+        "row": 1376,
+        "col": 1332,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.9014570116996765,
+        "ndvi_after": 0.9100022315979004,
+        "delta_ndvi": 0.008545219898223877,
+        "delta_ndwi": -0.010255038738250732,
+        "brightness_after": 0.02667585015296936,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.098491,
+          -7.393583
+        ]
+      },
+      "properties": {
+        "point_id": 29,
+        "row": 280,
+        "col": 537,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.588102400302887,
+        "ndvi_after": 0.7193008065223694,
+        "delta_ndvi": 0.13119840621948242,
+        "delta_ndwi": -0.06744939088821411,
+        "brightness_after": 0.03447456657886505,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.143344,
+          -7.505809
+        ]
+      },
+      "properties": {
+        "point_id": 30,
+        "row": 1540,
+        "col": 1036,
+        "stratum": "stable",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8932982683181763,
+        "ndvi_after": 0.9255039691925049,
+        "delta_ndvi": 0.03220570087432861,
+        "delta_ndwi": -0.05366992950439453,
+        "brightness_after": 0.02527310885488987,
+        "loss_score": 0.0,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.087885,
+          -7.526825
+        ]
+      },
+      "properties": {
+        "point_id": 31,
+        "row": 1776,
+        "col": 419,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6791946291923523,
+        "ndvi_after": 0.6561093926429749,
+        "delta_ndvi": -0.02308523654937744,
+        "delta_ndwi": -0.021877646446228027,
+        "brightness_after": 0.028107265010476112,
+        "loss_score": 0.02308523654937744,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.200511,
+          -7.374876
+        ]
+      },
+      "properties": {
+        "point_id": 32,
+        "row": 70,
+        "col": 1672,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7262676358222961,
+        "ndvi_after": 0.7094935178756714,
+        "delta_ndvi": -0.016774117946624756,
+        "delta_ndwi": 0.052361369132995605,
+        "brightness_after": 0.03978585824370384,
+        "loss_score": 0.016774117946624756,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.156288,
+          -7.390198
+        ]
+      },
+      "properties": {
+        "point_id": 33,
+        "row": 242,
+        "col": 1180,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8442344069480896,
+        "ndvi_after": 0.7698960304260254,
+        "delta_ndvi": -0.07433837652206421,
+        "delta_ndwi": 0.07016617059707642,
+        "brightness_after": 0.02783268690109253,
+        "loss_score": 0.07433837652206421,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.199522,
+          -7.539916
+        ]
+      },
+      "properties": {
+        "point_id": 34,
+        "row": 1923,
+        "col": 1661,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.6618950366973877,
+        "ndvi_after": 0.6103033423423767,
+        "delta_ndvi": -0.051591694355010986,
+        "delta_ndwi": 0.039586007595062256,
+        "brightness_after": 0.046164724975824356,
+        "loss_score": 0.051591694355010986,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.188107,
+          -7.399997
+        ]
+      },
+      "properties": {
+        "point_id": 35,
+        "row": 352,
+        "col": 1534,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8713178038597107,
+        "ndvi_after": 0.7933022379875183,
+        "delta_ndvi": -0.07801556587219238,
+        "delta_ndwi": 0.06484442949295044,
+        "brightness_after": 0.02787262201309204,
+        "loss_score": 0.07801556587219238,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.098312,
+          -7.406411
+        ]
+      },
+      "properties": {
+        "point_id": 36,
+        "row": 424,
+        "col": 535,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.828477680683136,
+        "ndvi_after": 0.7909672260284424,
+        "delta_ndvi": -0.037510454654693604,
+        "delta_ndwi": 0.01788151264190674,
+        "brightness_after": 0.024091579020023346,
+        "loss_score": 0.037510454654693604,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.223881,
+          -7.402046
+        ]
+      },
+      "properties": {
+        "point_id": 37,
+        "row": 375,
+        "col": 1932,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.687048614025116,
+        "ndvi_after": 0.632573127746582,
+        "delta_ndvi": -0.054475486278533936,
+        "delta_ndwi": 0.04363065958023071,
+        "brightness_after": 0.03833044692873955,
+        "loss_score": 0.054475486278533936,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.083121,
+          -7.383072
+        ]
+      },
+      "properties": {
+        "point_id": 38,
+        "row": 162,
+        "col": 366,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8417378067970276,
+        "ndvi_after": 0.823159396648407,
+        "delta_ndvi": -0.018578410148620605,
+        "delta_ndwi": 0.01389545202255249,
+        "brightness_after": 0.023354893550276756,
+        "loss_score": 0.018578410148620605,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.136243,
+          -7.431084
+        ]
+      },
+      "properties": {
+        "point_id": 39,
+        "row": 701,
+        "col": 957,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7851239442825317,
+        "ndvi_after": 0.7697628140449524,
+        "delta_ndvi": -0.015361130237579346,
+        "delta_ndwi": 0.023684442043304443,
+        "brightness_after": 0.025765076279640198,
+        "loss_score": 0.015361130237579346,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.173725,
+          -7.418169
+        ]
+      },
+      "properties": {
+        "point_id": 40,
+        "row": 556,
+        "col": 1374,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7918660044670105,
+        "ndvi_after": 0.7863021492958069,
+        "delta_ndvi": -0.005563855171203613,
+        "delta_ndwi": 0.02467358112335205,
+        "brightness_after": 0.026239395141601562,
+        "loss_score": 0.005563855171203613,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.152063,
+          -7.483989
+        ]
+      },
+      "properties": {
+        "point_id": 41,
+        "row": 1295,
+        "col": 1133,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8035562634468079,
+        "ndvi_after": 0.7516237497329712,
+        "delta_ndvi": -0.05193251371383667,
+        "delta_ndwi": 0.012642920017242432,
+        "brightness_after": 0.026551628485322,
+        "loss_score": 0.05193251371383667,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.204466,
+          -7.522373
+        ]
+      },
+      "properties": {
+        "point_id": 42,
+        "row": 1726,
+        "col": 1716,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.9087269306182861,
+        "ndvi_after": 0.9013510346412659,
+        "delta_ndvi": -0.007375895977020264,
+        "delta_ndwi": 0.0039481520652771,
+        "brightness_after": 0.022075703367590904,
+        "loss_score": 0.007375895977020264,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.136603,
+          -7.444534
+        ]
+      },
+      "properties": {
+        "point_id": 43,
+        "row": 852,
+        "col": 961,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8458318710327148,
+        "ndvi_after": 0.8268503546714783,
+        "delta_ndvi": -0.018981516361236572,
+        "delta_ndwi": 0.0034125447273254395,
+        "brightness_after": 0.021124208346009254,
+        "loss_score": 0.018981516361236572,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.176602,
+          -7.379954
+        ]
+      },
+      "properties": {
+        "point_id": 44,
+        "row": 127,
+        "col": 1406,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.854941725730896,
+        "ndvi_after": 0.7954980134963989,
+        "delta_ndvi": -0.05944371223449707,
+        "delta_ndwi": 0.06843286752700806,
+        "brightness_after": 0.03316054120659828,
+        "loss_score": 0.05944371223449707,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.075301,
+          -7.493073
+        ]
+      },
+      "properties": {
+        "point_id": 45,
+        "row": 1397,
+        "col": 279,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.5031894445419312,
+        "ndvi_after": 0.3358951807022095,
+        "delta_ndvi": -0.16729426383972168,
+        "delta_ndwi": 0.11864691972732544,
+        "brightness_after": 0.04845191910862923,
+        "loss_score": 0.16729426383972168,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.220016,
+          -7.456023
+        ]
+      },
+      "properties": {
+        "point_id": 46,
+        "row": 981,
+        "col": 1889,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.766172468662262,
+        "ndvi_after": 0.718551516532898,
+        "delta_ndvi": -0.047620952129364014,
+        "delta_ndwi": 0.023267924785614014,
+        "brightness_after": 0.03507968410849571,
+        "loss_score": 0.047620952129364014,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.141636,
+          -7.452995
+        ]
+      },
+      "properties": {
+        "point_id": 47,
+        "row": 947,
+        "col": 1017,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8565430045127869,
+        "ndvi_after": 0.8328751921653748,
+        "delta_ndvi": -0.02366781234741211,
+        "delta_ndwi": 0.013945043087005615,
+        "brightness_after": 0.021850302815437317,
+        "loss_score": 0.02366781234741211,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.150535,
+          -7.405965
+        ]
+      },
+      "properties": {
+        "point_id": 48,
+        "row": 419,
+        "col": 1116,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8257293105125427,
+        "ndvi_after": 0.7920438051223755,
+        "delta_ndvi": -0.033685505390167236,
+        "delta_ndwi": 0.042976438999176025,
+        "brightness_after": 0.025574758648872375,
+        "loss_score": 0.033685505390167236,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.172018,
+          -7.531367
+        ]
+      },
+      "properties": {
+        "point_id": 49,
+        "row": 1827,
+        "col": 1355,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8979859352111816,
+        "ndvi_after": 0.8920320868492126,
+        "delta_ndvi": -0.005953848361968994,
+        "delta_ndwi": 0.010565876960754395,
+        "brightness_after": 0.028731808066368103,
+        "loss_score": 0.005953848361968994,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.13912,
+          -7.47446
+        ]
+      },
+      "properties": {
+        "point_id": 50,
+        "row": 1188,
+        "col": 989,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8681572675704956,
+        "ndvi_after": 0.8319317698478699,
+        "delta_ndvi": -0.03622549772262573,
+        "delta_ndwi": 0.010670602321624756,
+        "brightness_after": 0.025564851239323616,
+        "loss_score": 0.03622549772262573,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.182894,
+          -7.416565
+        ]
+      },
+      "properties": {
+        "point_id": 51,
+        "row": 538,
+        "col": 1476,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8029053211212158,
+        "ndvi_after": 0.7743375897407532,
+        "delta_ndvi": -0.028567731380462646,
+        "delta_ndwi": 0.012521862983703613,
+        "brightness_after": 0.02527456544339657,
+        "loss_score": 0.028567731380462646,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.102806,
+          -7.456914
+        ]
+      },
+      "properties": {
+        "point_id": 52,
+        "row": 991,
+        "col": 585,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7591380476951599,
+        "ndvi_after": 0.7458544969558716,
+        "delta_ndvi": -0.01328355073928833,
+        "delta_ndwi": 0.0414162278175354,
+        "brightness_after": 0.037581901997327805,
+        "loss_score": 0.01328355073928833,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.215252,
+          -7.410775
+        ]
+      },
+      "properties": {
+        "point_id": 53,
+        "row": 473,
+        "col": 1836,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8580165505409241,
+        "ndvi_after": 0.7920830249786377,
+        "delta_ndvi": -0.06593352556228638,
+        "delta_ndwi": 0.0115242600440979,
+        "brightness_after": 0.03294465318322182,
+        "loss_score": 0.06593352556228638,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.173725,
+          -7.4016
+        ]
+      },
+      "properties": {
+        "point_id": 54,
+        "row": 370,
+        "col": 1374,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.850329577922821,
+        "ndvi_after": 0.7777867317199707,
+        "delta_ndvi": -0.07254284620285034,
+        "delta_ndwi": 0.07527273893356323,
+        "brightness_after": 0.02852063626050949,
+        "loss_score": 0.07254284620285034,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.174444,
+          -7.460833
+        ]
+      },
+      "properties": {
+        "point_id": 55,
+        "row": 1035,
+        "col": 1382,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.7894291281700134,
+        "ndvi_after": 0.7445710897445679,
+        "delta_ndvi": -0.04485803842544556,
+        "delta_ndwi": 0.04108470678329468,
+        "brightness_after": 0.02870175801217556,
+        "loss_score": 0.04485803842544556,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.158984,
+          -7.417367
+        ]
+      },
+      "properties": {
+        "point_id": 56,
+        "row": 547,
+        "col": 1210,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8525868654251099,
+        "ndvi_after": 0.8187986612319946,
+        "delta_ndvi": -0.033788204193115234,
+        "delta_ndwi": 0.022328555583953857,
+        "brightness_after": 0.02410372532904148,
+        "loss_score": 0.033788204193115234,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.232421,
+          -7.376747
+        ]
+      },
+      "properties": {
+        "point_id": 57,
+        "row": 91,
+        "col": 2027,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8458741903305054,
+        "ndvi_after": 0.6669991612434387,
+        "delta_ndvi": -0.17887502908706665,
+        "delta_ndwi": 0.1728784441947937,
+        "brightness_after": 0.04333159700036049,
+        "loss_score": 0.17887502908706665,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.141546,
+          -7.413626
+        ]
+      },
+      "properties": {
+        "point_id": 58,
+        "row": 505,
+        "col": 1016,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8658849596977234,
+        "ndvi_after": 0.7542802691459656,
+        "delta_ndvi": -0.11160469055175781,
+        "delta_ndwi": 0.07909458875656128,
+        "brightness_after": 0.02590498887002468,
+        "loss_score": 0.11160469055175781,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.214084,
+          -7.38619
+        ]
+      },
+      "properties": {
+        "point_id": 59,
+        "row": 197,
+        "col": 1823,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "vegetasi tetap (NDVI akhir tinggi, dNDVI kecil)",
+        "ndvi_before": 0.8146432042121887,
+        "ndvi_after": 0.7305911183357239,
+        "delta_ndvi": -0.08405208587646484,
+        "delta_ndwi": 0.27783942222595215,
+        "brightness_after": 0.017417823895812035,
+        "loss_score": 0.08405208587646484,
+        "scl_after": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.068739,
+          -7.50376
+        ]
+      },
+      "properties": {
+        "point_id": 60,
+        "row": 1517,
+        "col": 206,
+        "stratum": "weak",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.5907065868377686,
+        "ndvi_after": 0.4989161789417267,
+        "delta_ndvi": -0.09179040789604187,
+        "delta_ndwi": 0.01637136936187744,
+        "brightness_after": 0.04046521708369255,
+        "loss_score": 0.09179040789604187,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.098581,
+          -7.472233
+        ]
+      },
+      "properties": {
+        "point_id": 61,
+        "row": 1163,
+        "col": 538,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8545175790786743,
+        "ndvi_after": 0.45921075344085693,
+        "delta_ndvi": -0.3953068256378174,
+        "delta_ndwi": 0.192082941532135,
+        "brightness_after": 0.04013936221599579,
+        "loss_score": 0.3953068256378174,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.203927,
+          -7.392693
+        ]
+      },
+      "properties": {
+        "point_id": 62,
+        "row": 270,
+        "col": 1710,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8383679389953613,
+        "ndvi_after": 0.6382620334625244,
+        "delta_ndvi": -0.20010590553283691,
+        "delta_ndwi": 0.17824512720108032,
+        "brightness_after": 0.03894190490245819,
+        "loss_score": 0.20010590553283691,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.222174,
+          -7.477844
+        ]
+      },
+      "properties": {
+        "point_id": 63,
+        "row": 1226,
+        "col": 1913,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.7266536951065063,
+        "ndvi_after": 0.3819533884525299,
+        "delta_ndvi": -0.34470030665397644,
+        "delta_ndwi": 0.1568394899368286,
+        "brightness_after": 0.03969632089138031,
+        "loss_score": 0.34470030665397644,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.144692,
+          -7.460566
+        ]
+      },
+      "properties": {
+        "point_id": 64,
+        "row": 1032,
+        "col": 1051,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8529839515686035,
+        "ndvi_after": 0.6347764134407043,
+        "delta_ndvi": -0.21820753812789917,
+        "delta_ndwi": 0.1048930287361145,
+        "brightness_after": 0.03183121606707573,
+        "loss_score": 0.21820753812789917,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.188197,
+          -7.467067
+        ]
+      },
+      "properties": {
+        "point_id": 65,
+        "row": 1105,
+        "col": 1535,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.5771475434303284,
+        "ndvi_after": 0.36908432841300964,
+        "delta_ndvi": -0.20806321501731873,
+        "delta_ndwi": 0.08936196565628052,
+        "brightness_after": 0.048110198229551315,
+        "loss_score": 0.20806321501731873,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.089772,
+          -7.471075
+        ]
+      },
+      "properties": {
+        "point_id": 66,
+        "row": 1150,
+        "col": 440,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7160962820053101,
+        "ndvi_after": 0.4943392276763916,
+        "delta_ndvi": -0.22175705432891846,
+        "delta_ndwi": 0.11792939901351929,
+        "brightness_after": 0.046891260892152786,
+        "loss_score": 0.22175705432891846,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.221814,
+          -7.463238
+        ]
+      },
+      "properties": {
+        "point_id": 67,
+        "row": 1062,
+        "col": 1909,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7330073118209839,
+        "ndvi_after": 0.3752286732196808,
+        "delta_ndvi": -0.3577786386013031,
+        "delta_ndwi": 0.10898780822753906,
+        "brightness_after": 0.06530395895242691,
+        "loss_score": 0.3577786386013031,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.220196,
+          -7.497081
+        ]
+      },
+      "properties": {
+        "point_id": 68,
+        "row": 1442,
+        "col": 1891,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.6457679867744446,
+        "ndvi_after": 0.4417707324028015,
+        "delta_ndvi": -0.20399725437164307,
+        "delta_ndwi": 0.08694130182266235,
+        "brightness_after": 0.06142169237136841,
+        "loss_score": 0.20399725437164307,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.225409,
+          -7.404896
+        ]
+      },
+      "properties": {
+        "point_id": 69,
+        "row": 407,
+        "col": 1949,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8548531532287598,
+        "ndvi_after": 0.6426364779472351,
+        "delta_ndvi": -0.21221667528152466,
+        "delta_ndwi": 0.17699593305587769,
+        "brightness_after": 0.041822195053100586,
+        "loss_score": 0.21221667528152466,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.158445,
+          -7.47535
+        ]
+      },
+      "properties": {
+        "point_id": 70,
+        "row": 1198,
+        "col": 1204,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8224195241928101,
+        "ndvi_after": 0.50057452917099,
+        "delta_ndvi": -0.32184499502182007,
+        "delta_ndwi": 0.0745806097984314,
+        "brightness_after": 0.04719163477420807,
+        "loss_score": 0.32184499502182007,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.115659,
+          -7.487285
+        ]
+      },
+      "properties": {
+        "point_id": 71,
+        "row": 1332,
+        "col": 728,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7325723171234131,
+        "ndvi_after": 0.5047160983085632,
+        "delta_ndvi": -0.22785621881484985,
+        "delta_ndwi": 0.07902228832244873,
+        "brightness_after": 0.04229016229510307,
+        "loss_score": 0.22785621881484985,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.208691,
+          -7.447117
+        ]
+      },
+      "properties": {
+        "point_id": 72,
+        "row": 881,
+        "col": 1763,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.6793146133422852,
+        "ndvi_after": 0.4247397184371948,
+        "delta_ndvi": -0.25457489490509033,
+        "delta_ndwi": 0.11031085252761841,
+        "brightness_after": 0.05021562799811363,
+        "loss_score": 0.25457489490509033,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.226938,
+          -7.391267
+        ]
+      },
+      "properties": {
+        "point_id": 73,
+        "row": 254,
+        "col": 1966,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8558242321014404,
+        "ndvi_after": 0.5711205005645752,
+        "delta_ndvi": -0.28470373153686523,
+        "delta_ndwi": 0.25496381521224976,
+        "brightness_after": 0.05577379837632179,
+        "loss_score": 0.28470373153686523,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.119884,
+          -7.484435
+        ]
+      },
+      "properties": {
+        "point_id": 74,
+        "row": 1300,
+        "col": 775,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7995282411575317,
+        "ndvi_after": 0.46120813488960266,
+        "delta_ndvi": -0.3383201062679291,
+        "delta_ndwi": 0.25483188033103943,
+        "brightness_after": 0.049418479204177856,
+        "loss_score": 0.3383201062679291,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.211927,
+          -7.459764
+        ]
+      },
+      "properties": {
+        "point_id": 75,
+        "row": 1023,
+        "col": 1799,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7444037795066833,
+        "ndvi_after": 0.3617797791957855,
+        "delta_ndvi": -0.3826240003108978,
+        "delta_ndwi": 0.23342004418373108,
+        "brightness_after": 0.07402929663658142,
+        "loss_score": 0.3826240003108978,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.219297,
+          -7.475707
+        ]
+      },
+      "properties": {
+        "point_id": 76,
+        "row": 1202,
+        "col": 1881,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.9304429292678833,
+        "ndvi_after": 0.5906897187232971,
+        "delta_ndvi": -0.3397532105445862,
+        "delta_ndwi": 0.20072609186172485,
+        "brightness_after": 0.06394078582525253,
+        "loss_score": 0.3397532105445862,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.228016,
+          -7.540183
+        ]
+      },
+      "properties": {
+        "point_id": 77,
+        "row": 1926,
+        "col": 1978,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.5376197099685669,
+        "ndvi_after": 0.31358954310417175,
+        "delta_ndvi": -0.22403016686439514,
+        "delta_ndwi": 0.21601593494415283,
+        "brightness_after": 0.061493318527936935,
+        "loss_score": 0.22403016686439514,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.125637,
+          -7.455489
+        ]
+      },
+      "properties": {
+        "point_id": 78,
+        "row": 975,
+        "col": 839,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8564863801002502,
+        "ndvi_after": 0.4670993685722351,
+        "delta_ndvi": -0.38938701152801514,
+        "delta_ndwi": 0.21276652812957764,
+        "brightness_after": 0.04812237620353699,
+        "loss_score": 0.38938701152801514,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.215971,
+          -7.461011
+        ]
+      },
+      "properties": {
+        "point_id": 79,
+        "row": 1037,
+        "col": 1844,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8074415326118469,
+        "ndvi_after": 0.5496706962585449,
+        "delta_ndvi": -0.257770836353302,
+        "delta_ndwi": 0.13571125268936157,
+        "brightness_after": 0.048574816435575485,
+        "loss_score": 0.257770836353302,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.078806,
+          -7.496992
+        ]
+      },
+      "properties": {
+        "point_id": 80,
+        "row": 1441,
+        "col": 318,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8274388313293457,
+        "ndvi_after": 0.4699282646179199,
+        "delta_ndvi": -0.3575105667114258,
+        "delta_ndwi": 0.14318645000457764,
+        "brightness_after": 0.034407440572977066,
+        "loss_score": 0.3575105667114258,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.168692,
+          -7.479091
+        ]
+      },
+      "properties": {
+        "point_id": 81,
+        "row": 1240,
+        "col": 1318,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.6911951899528503,
+        "ndvi_after": 0.31691041588783264,
+        "delta_ndvi": -0.3742847740650177,
+        "delta_ndwi": 0.24372726678848267,
+        "brightness_after": 0.06831146031618118,
+        "loss_score": 0.3742847740650177,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.210309,
+          -7.475707
+        ]
+      },
+      "properties": {
+        "point_id": 82,
+        "row": 1202,
+        "col": 1781,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.9202980995178223,
+        "ndvi_after": 0.5598756670951843,
+        "delta_ndvi": -0.36042243242263794,
+        "delta_ndwi": 0.28000158071517944,
+        "brightness_after": 0.056974250823259354,
+        "loss_score": 0.36042243242263794,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.166894,
+          -7.476864
+        ]
+      },
+      "properties": {
+        "point_id": 83,
+        "row": 1215,
+        "col": 1298,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7280000448226929,
+        "ndvi_after": 0.3450360596179962,
+        "delta_ndvi": -0.38296398520469666,
+        "delta_ndwi": 0.1714906096458435,
+        "brightness_after": 0.06539645791053772,
+        "loss_score": 0.38296398520469666,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.16995,
+          -7.46297
+        ]
+      },
+      "properties": {
+        "point_id": 84,
+        "row": 1059,
+        "col": 1332,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.519575834274292,
+        "ndvi_after": 0.1645970344543457,
+        "delta_ndvi": -0.3549787998199463,
+        "delta_ndwi": 0.23353701829910278,
+        "brightness_after": 0.11637166887521744,
+        "loss_score": 0.3549787998199463,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.194039,
+          -7.46965
+        ]
+      },
+      "properties": {
+        "point_id": 85,
+        "row": 1134,
+        "col": 1600,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7619932889938354,
+        "ndvi_after": 0.38823390007019043,
+        "delta_ndvi": -0.373759388923645,
+        "delta_ndwi": 0.17978203296661377,
+        "brightness_after": 0.04968520998954773,
+        "loss_score": 0.373759388923645,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.063436,
+          -7.508926
+        ]
+      },
+      "properties": {
+        "point_id": 86,
+        "row": 1575,
+        "col": 147,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7009822130203247,
+        "ndvi_after": 0.35856321454048157,
+        "delta_ndvi": -0.34241899847984314,
+        "delta_ndwi": 0.24396288394927979,
+        "brightness_after": 0.05042635276913643,
+        "loss_score": 0.34241899847984314,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.081593,
+          -7.489511
+        ]
+      },
+      "properties": {
+        "point_id": 87,
+        "row": 1357,
+        "col": 349,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7647576928138733,
+        "ndvi_after": 0.5257380604743958,
+        "delta_ndvi": -0.23901963233947754,
+        "delta_ndwi": 0.040603816509246826,
+        "brightness_after": 0.035649776458740234,
+        "loss_score": 0.23901963233947754,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.076829,
+          -7.496814
+        ]
+      },
+      "properties": {
+        "point_id": 88,
+        "row": 1439,
+        "col": 296,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7168723940849304,
+        "ndvi_after": 0.4676993191242218,
+        "delta_ndvi": -0.24917307496070862,
+        "delta_ndwi": 0.09332108497619629,
+        "brightness_after": 0.049769025295972824,
+        "loss_score": 0.24917307496070862,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.106222,
+          -7.534039
+        ]
+      },
+      "properties": {
+        "point_id": 89,
+        "row": 1857,
+        "col": 623,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7571238279342651,
+        "ndvi_after": 0.46851861476898193,
+        "delta_ndvi": -0.2886052131652832,
+        "delta_ndwi": 0.08056116104125977,
+        "brightness_after": 0.038823749870061874,
+        "loss_score": 0.2886052131652832,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.161052,
+          -7.475528
+        ]
+      },
+      "properties": {
+        "point_id": 90,
+        "row": 1200,
+        "col": 1233,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8088764548301697,
+        "ndvi_after": 0.527521550655365,
+        "delta_ndvi": -0.2813549041748047,
+        "delta_ndwi": 0.14825868606567383,
+        "brightness_after": 0.0498507022857666,
+        "loss_score": 0.2813549041748047,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.200152,
+          -7.465197
+        ]
+      },
+      "properties": {
+        "point_id": 91,
+        "row": 1084,
+        "col": 1668,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.744787335395813,
+        "ndvi_after": 0.5130478739738464,
+        "delta_ndvi": -0.23173946142196655,
+        "delta_ndwi": 0.13383030891418457,
+        "brightness_after": 0.05096818879246712,
+        "loss_score": 0.23173946142196655,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.155569,
+          -7.478557
+        ]
+      },
+      "properties": {
+        "point_id": 92,
+        "row": 1234,
+        "col": 1172,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.7451404333114624,
+        "ndvi_after": 0.480995774269104,
+        "delta_ndvi": -0.2641446590423584,
+        "delta_ndwi": 0.11026424169540405,
+        "brightness_after": 0.05322714522480965,
+        "loss_score": 0.2641446590423584,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.16986,
+          -7.470897
+        ]
+      },
+      "properties": {
+        "point_id": 93,
+        "row": 1148,
+        "col": 1331,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7331571578979492,
+        "ndvi_after": 0.33909842371940613,
+        "delta_ndvi": -0.3940587341785431,
+        "delta_ndwi": 0.259585976600647,
+        "brightness_after": 0.06681652367115021,
+        "loss_score": 0.3940587341785431,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.210848,
+          -7.449789
+        ]
+      },
+      "properties": {
+        "point_id": 94,
+        "row": 911,
+        "col": 1787,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7362728714942932,
+        "ndvi_after": 0.3685557544231415,
+        "delta_ndvi": -0.36771711707115173,
+        "delta_ndwi": 0.19469964504241943,
+        "brightness_after": 0.04752156510949135,
+        "loss_score": 0.36771711707115173,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.231072,
+          -7.475974
+        ]
+      },
+      "properties": {
+        "point_id": 95,
+        "row": 1205,
+        "col": 2012,
+        "stratum": "moderate",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7240038514137268,
+        "ndvi_after": 0.3996618688106537,
+        "delta_ndvi": -0.3243419826030731,
+        "delta_ndwi": 0.18832409381866455,
+        "brightness_after": 0.049327392131090164,
+        "loss_score": 0.3243419826030731,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.074043,
+          -7.493786
+        ]
+      },
+      "properties": {
+        "point_id": 96,
+        "row": 1405,
+        "col": 265,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.7041037082672119,
+        "ndvi_after": 0.16711468994617462,
+        "delta_ndvi": -0.5369890332221985,
+        "delta_ndwi": 0.4053797125816345,
+        "brightness_after": 0.1317330151796341,
+        "loss_score": 0.5369890332221985,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.06002,
+          -7.514625
+        ]
+      },
+      "properties": {
+        "point_id": 97,
+        "row": 1639,
+        "col": 109,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.9513694047927856,
+        "ndvi_after": 0.2881571650505066,
+        "delta_ndvi": -0.663212239742279,
+        "delta_ndwi": 0.4099544882774353,
+        "brightness_after": 0.08583026379346848,
+        "loss_score": 0.663212239742279,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.168153,
+          -7.474816
+        ]
+      },
+      "properties": {
+        "point_id": 98,
+        "row": 1192,
+        "col": 1312,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7830004692077637,
+        "ndvi_after": 0.3678975999355316,
+        "delta_ndvi": -0.41510286927223206,
+        "delta_ndwi": 0.2014385461807251,
+        "brightness_after": 0.05379198119044304,
+        "loss_score": 0.41510286927223206,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.137502,
+          -7.458963
+        ]
+      },
+      "properties": {
+        "point_id": 99,
+        "row": 1014,
+        "col": 971,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8617352247238159,
+        "ndvi_after": 0.4549984335899353,
+        "delta_ndvi": -0.4067367911338806,
+        "delta_ndwi": 0.1551266312599182,
+        "brightness_after": 0.04080212116241455,
+        "loss_score": 0.4067367911338806,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.203477,
+          -7.458606
+        ]
+      },
+      "properties": {
+        "point_id": 100,
+        "row": 1010,
+        "col": 1705,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7300612926483154,
+        "ndvi_after": 0.3216939866542816,
+        "delta_ndvi": -0.4083673059940338,
+        "delta_ndwi": 0.24076849222183228,
+        "brightness_after": 0.04984194040298462,
+        "loss_score": 0.4083673059940338,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.188556,
+          -7.475439
+        ]
+      },
+      "properties": {
+        "point_id": 101,
+        "row": 1199,
+        "col": 1539,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "vegetasi tetap (tidak memenuhi aturan referensi)",
+        "ndvi_before": 0.8987480401992798,
+        "ndvi_after": 0.4706355631351471,
+        "delta_ndvi": -0.4281124770641327,
+        "delta_ndwi": 0.21928656101226807,
+        "brightness_after": 0.06209641695022583,
+        "loss_score": 0.4281124770641327,
+        "scl_after": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.207972,
+          -7.456825
+        ]
+      },
+      "properties": {
+        "point_id": 102,
+        "row": 990,
+        "col": 1755,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7918112277984619,
+        "ndvi_after": 0.37656137347221375,
+        "delta_ndvi": -0.41524985432624817,
+        "delta_ndwi": 0.24428558349609375,
+        "brightness_after": 0.045026227831840515,
+        "loss_score": 0.41524985432624817,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.125637,
+          -7.467157
+        ]
+      },
+      "properties": {
+        "point_id": 103,
+        "row": 1106,
+        "col": 839,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.8337478041648865,
+        "ndvi_after": 0.41019174456596375,
+        "delta_ndvi": -0.42355605959892273,
+        "delta_ndwi": 0.2223832607269287,
+        "brightness_after": 0.05209385231137276,
+        "loss_score": 0.42355605959892273,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.059211,
+          -7.511686
+        ]
+      },
+      "properties": {
+        "point_id": 104,
+        "row": 1606,
+        "col": 100,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.9401373863220215,
+        "ndvi_after": 0.3305783271789551,
+        "delta_ndvi": -0.6095590591430664,
+        "delta_ndwi": 0.336271196603775,
+        "brightness_after": 0.07580486685037613,
+        "loss_score": 0.6095590591430664,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.165007,
+          -7.477221
+        ]
+      },
+      "properties": {
+        "point_id": 105,
+        "row": 1219,
+        "col": 1277,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7631470561027527,
+        "ndvi_after": 0.3622180223464966,
+        "delta_ndvi": -0.4009290337562561,
+        "delta_ndwi": 0.21567118167877197,
+        "brightness_after": 0.0534963496029377,
+        "loss_score": 0.4009290337562561,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.19332,
+          -7.4668
+        ]
+      },
+      "properties": {
+        "point_id": 106,
+        "row": 1102,
+        "col": 1592,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7871862053871155,
+        "ndvi_after": 0.3541311025619507,
+        "delta_ndvi": -0.4330551028251648,
+        "delta_ndwi": 0.2356320321559906,
+        "brightness_after": 0.05339580401778221,
+        "loss_score": 0.4330551028251648,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.073144,
+          -7.495567
+        ]
+      },
+      "properties": {
+        "point_id": 107,
+        "row": 1425,
+        "col": 255,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7640056014060974,
+        "ndvi_after": 0.34702906012535095,
+        "delta_ndvi": -0.41697654128074646,
+        "delta_ndwi": 0.2636982202529907,
+        "brightness_after": 0.05265200138092041,
+        "loss_score": 0.41697654128074646,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.168692,
+          -7.478735
+        ]
+      },
+      "properties": {
+        "point_id": 108,
+        "row": 1236,
+        "col": 1318,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7813687920570374,
+        "ndvi_after": 0.3167739510536194,
+        "delta_ndvi": -0.46459484100341797,
+        "delta_ndwi": 0.28284263610839844,
+        "brightness_after": 0.07047680765390396,
+        "loss_score": 0.46459484100341797,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.20177,
+          -7.461724
+        ]
+      },
+      "properties": {
+        "point_id": 109,
+        "row": 1045,
+        "col": 1686,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8075228333473206,
+        "ndvi_after": 0.2585795521736145,
+        "delta_ndvi": -0.548943281173706,
+        "delta_ndwi": 0.31751805543899536,
+        "brightness_after": 0.07903901487588882,
+        "loss_score": 0.548943281173706,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.203657,
+          -7.461278
+        ]
+      },
+      "properties": {
+        "point_id": 110,
+        "row": 1040,
+        "col": 1707,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8049658536911011,
+        "ndvi_after": 0.2903258800506592,
+        "delta_ndvi": -0.5146399736404419,
+        "delta_ndwi": 0.28437191247940063,
+        "brightness_after": 0.07606758922338486,
+        "loss_score": 0.5146399736404419,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.171478,
+          -7.466711
+        ]
+      },
+      "properties": {
+        "point_id": 111,
+        "row": 1101,
+        "col": 1349,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7578692436218262,
+        "ndvi_after": 0.3223682641983032,
+        "delta_ndvi": -0.43550097942352295,
+        "delta_ndwi": 0.29940706491470337,
+        "brightness_after": 0.05727548524737358,
+        "loss_score": 0.43550097942352295,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.213455,
+          -7.462347
+        ]
+      },
+      "properties": {
+        "point_id": 112,
+        "row": 1052,
+        "col": 1816,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.8286507725715637,
+        "ndvi_after": 0.33246439695358276,
+        "delta_ndvi": -0.49618637561798096,
+        "delta_ndwi": 0.2638553977012634,
+        "brightness_after": 0.07919105142354965,
+        "loss_score": 0.49618637561798096,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.20914,
+          -7.457716
+        ]
+      },
+      "properties": {
+        "point_id": 113,
+        "row": 1000,
+        "col": 1768,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8361981511116028,
+        "ndvi_after": 0.2985515296459198,
+        "delta_ndvi": -0.5376466512680054,
+        "delta_ndwi": 0.3079724907875061,
+        "brightness_after": 0.0819297507405281,
+        "loss_score": 0.5376466512680054,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.099031,
+          -7.472322
+        ]
+      },
+      "properties": {
+        "point_id": 114,
+        "row": 1164,
+        "col": 543,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.8300211429595947,
+        "ndvi_after": 0.3767833113670349,
+        "delta_ndvi": -0.4532378315925598,
+        "delta_ndwi": 0.25531354546546936,
+        "brightness_after": 0.04795066639780998,
+        "loss_score": 0.4532378315925598,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.149456,
+          -7.45727
+        ]
+      },
+      "properties": {
+        "point_id": 115,
+        "row": 995,
+        "col": 1104,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.8645066022872925,
+        "ndvi_after": 0.44859617948532104,
+        "delta_ndvi": -0.41591042280197144,
+        "delta_ndwi": 0.19395703077316284,
+        "brightness_after": 0.03942727670073509,
+        "loss_score": 0.41591042280197144,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.223252,
+          -7.463683
+        ]
+      },
+      "properties": {
+        "point_id": 116,
+        "row": 1067,
+        "col": 1925,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.6296296715736389,
+        "ndvi_after": 0.21215194463729858,
+        "delta_ndvi": -0.41747772693634033,
+        "delta_ndwi": 0.14590990543365479,
+        "brightness_after": 0.08865982294082642,
+        "loss_score": 0.41747772693634033,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.17004,
+          -7.461902
+        ]
+      },
+      "properties": {
+        "point_id": 117,
+        "row": 1047,
+        "col": 1333,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.7730036973953247,
+        "ndvi_after": 0.22773058712482452,
+        "delta_ndvi": -0.5452731251716614,
+        "delta_ndwi": 0.30185824632644653,
+        "brightness_after": 0.08250437676906586,
+        "loss_score": 0.5452731251716614,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.200242,
+          -7.46297
+        ]
+      },
+      "properties": {
+        "point_id": 118,
+        "row": 1059,
+        "col": 1669,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.7063106298446655,
+        "ndvi_after": 0.16665033996105194,
+        "delta_ndvi": -0.5396602749824524,
+        "delta_ndwi": 0.3216674029827118,
+        "brightness_after": 0.09612563997507095,
+        "loss_score": 0.5396602749824524,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.230533,
+          -7.461724
+        ]
+      },
+      "properties": {
+        "point_id": 119,
+        "row": 1045,
+        "col": 2006,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8225696682929993,
+        "ndvi_after": 0.2043604701757431,
+        "delta_ndvi": -0.618209183216095,
+        "delta_ndwi": 0.3621829152107239,
+        "brightness_after": 0.09787631034851074,
+        "loss_score": 0.618209183216095,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.224061,
+          -7.464485
+        ]
+      },
+      "properties": {
+        "point_id": 120,
+        "row": 1076,
+        "col": 1934,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.6159554719924927,
+        "ndvi_after": 0.16704578697681427,
+        "delta_ndvi": -0.4489096999168396,
+        "delta_ndwi": 0.35213273763656616,
+        "brightness_after": 0.10017336159944534,
+        "loss_score": 0.4489096999168396,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.229185,
+          -7.479447
+        ]
+      },
+      "properties": {
+        "point_id": 121,
+        "row": 1244,
+        "col": 1991,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8507652282714844,
+        "ndvi_after": 0.2585485875606537,
+        "delta_ndvi": -0.5922166109085083,
+        "delta_ndwi": 0.32592087984085083,
+        "brightness_after": 0.10387148708105087,
+        "loss_score": 0.5922166109085083,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.08411,
+          -7.513022
+        ]
+      },
+      "properties": {
+        "point_id": 122,
+        "row": 1621,
+        "col": 377,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8060531616210938,
+        "ndvi_after": 0.21182693541049957,
+        "delta_ndvi": -0.5942262411117554,
+        "delta_ndwi": 0.43595442175865173,
+        "brightness_after": 0.10593684762716293,
+        "loss_score": 0.5942262411117554,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.097682,
+          -7.473124
+        ]
+      },
+      "properties": {
+        "point_id": 123,
+        "row": 1173,
+        "col": 528,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.8533492088317871,
+        "ndvi_after": 0.43106502294540405,
+        "delta_ndvi": -0.42228418588638306,
+        "delta_ndwi": 0.26174482703208923,
+        "brightness_after": 0.0501147024333477,
+        "loss_score": 0.42228418588638306,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.169141,
+          -7.468403
+        ]
+      },
+      "properties": {
+        "point_id": 124,
+        "row": 1120,
+        "col": 1323,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.8767396211624146,
+        "ndvi_after": 0.33221435546875,
+        "delta_ndvi": -0.5445252656936646,
+        "delta_ndwi": 0.28261688351631165,
+        "brightness_after": 0.05531833693385124,
+        "loss_score": 0.5445252656936646,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.212826,
+          -7.467157
+        ]
+      },
+      "properties": {
+        "point_id": 125,
+        "row": 1106,
+        "col": 1809,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "intact",
+        "label_source": "rule",
+        "confidence": "low",
+        "note": "vegetasi rendah tetapi tidak memenuhi aturan pembukaan",
+        "ndvi_before": 0.9045685529708862,
+        "ndvi_after": 0.44178807735443115,
+        "delta_ndvi": -0.4627804756164551,
+        "delta_ndwi": 0.34330207109451294,
+        "brightness_after": 0.1265244036912918,
+        "loss_score": 0.4627804756164551,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.226039,
+          -7.479893
+        ]
+      },
+      "properties": {
+        "point_id": 126,
+        "row": 1249,
+        "col": 1956,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7715192437171936,
+        "ndvi_after": 0.3332093060016632,
+        "delta_ndvi": -0.4383099377155304,
+        "delta_ndwi": 0.2394523322582245,
+        "brightness_after": 0.06458089500665665,
+        "loss_score": 0.4383099377155304,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.187748,
+          -7.46306
+        ]
+      },
+      "properties": {
+        "point_id": 127,
+        "row": 1060,
+        "col": 1530,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.6994773149490356,
+        "ndvi_after": 0.1755048930644989,
+        "delta_ndvi": -0.5239723920822144,
+        "delta_ndwi": 0.25547125935554504,
+        "brightness_after": 0.09059631824493408,
+        "loss_score": 0.5239723920822144,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.161321,
+          -7.461724
+        ]
+      },
+      "properties": {
+        "point_id": 128,
+        "row": 1045,
+        "col": 1236,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "sinyal kuat: NDVI turun tajam & permukaan terbuka",
+        "ndvi_before": 0.8255382776260376,
+        "ndvi_after": 0.24745722115039825,
+        "delta_ndvi": -0.5780810713768005,
+        "delta_ndwi": 0.3100135922431946,
+        "brightness_after": 0.06124836206436157,
+        "loss_score": 0.5780810713768005,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.213814,
+          -7.463416
+        ]
+      },
+      "properties": {
+        "point_id": 129,
+        "row": 1064,
+        "col": 1820,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.8601941466331482,
+        "ndvi_after": 0.3113670349121094,
+        "delta_ndvi": -0.5488271117210388,
+        "delta_ndwi": 0.21448290348052979,
+        "brightness_after": 0.08300121873617172,
+        "loss_score": 0.5488271117210388,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.167433,
+          -7.476152
+        ]
+      },
+      "properties": {
+        "point_id": 130,
+        "row": 1207,
+        "col": 1304,
+        "stratum": "strong",
+        "role": "analysis",
+        "label": "cleared",
+        "label_source": "rule",
+        "confidence": "medium",
+        "note": "memenuhi aturan referensi (sinyal sedang)",
+        "ndvi_before": 0.7737342119216919,
+        "ndvi_after": 0.3572501838207245,
+        "delta_ndvi": -0.4164840281009674,
+        "delta_ndwi": 0.1971125602722168,
+        "brightness_after": 0.058220770210027695,
+        "loss_score": 0.4164840281009674,
+        "scl_after": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.055706,
+          -7.526024
+        ]
+      },
+      "properties": {
+        "point_id": 131,
+        "row": 1767,
+        "col": 61,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.1588039994239807,
+        "ndvi_after": -0.1612299680709839,
+        "delta_ndvi": -0.002425968647003174,
+        "delta_ndwi": -0.14423327147960663,
+        "brightness_after": 0.09230159968137741,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.058043,
+          -7.550156
+        ]
+      },
+      "properties": {
+        "point_id": 132,
+        "row": 2038,
+        "col": 87,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.12507857382297516,
+        "ndvi_after": -0.10282452404499054,
+        "delta_ndvi": 0.02225404977798462,
+        "delta_ndwi": -0.19794288277626038,
+        "brightness_after": 0.0955069437623024,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.069189,
+          -7.526202
+        ]
+      },
+      "properties": {
+        "point_id": 133,
+        "row": 1769,
+        "col": 211,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.20190346240997314,
+        "ndvi_after": -0.20293894410133362,
+        "delta_ndvi": -0.0010354816913604736,
+        "delta_ndwi": -0.12065382301807404,
+        "brightness_after": 0.09057173132896423,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.050223,
+          -7.531278
+        ]
+      },
+      "properties": {
+        "point_id": 134,
+        "row": 1826,
+        "col": 0,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.13561469316482544,
+        "ndvi_after": -0.15124334394931793,
+        "delta_ndvi": -0.015628650784492493,
+        "delta_ndwi": -0.12960541248321533,
+        "brightness_after": 0.09362586587667465,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.07575,
+          -7.542142
+        ]
+      },
+      "properties": {
+        "point_id": 135,
+        "row": 1948,
+        "col": 284,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.12155020236968994,
+        "ndvi_after": -0.1645795851945877,
+        "delta_ndvi": -0.043029382824897766,
+        "delta_ndwi": -0.09212139248847961,
+        "brightness_after": 0.0899449959397316,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.063886,
+          -7.522195
+        ]
+      },
+      "properties": {
+        "point_id": 136,
+        "row": 1724,
+        "col": 152,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.279750794172287,
+        "ndvi_after": -0.2082330584526062,
+        "delta_ndvi": 0.07151773571968079,
+        "delta_ndwi": -0.11447280645370483,
+        "brightness_after": 0.08385316282510757,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.054807,
+          -7.548554
+        ]
+      },
+      "properties": {
+        "point_id": 137,
+        "row": 2020,
+        "col": 51,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.1600496470928192,
+        "ndvi_after": -0.10111451148986816,
+        "delta_ndvi": 0.05893513560295105,
+        "delta_ndwi": -0.2133648693561554,
+        "brightness_after": 0.09680230170488358,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.094536,
+          -7.539471
+        ]
+      },
+      "properties": {
+        "point_id": 138,
+        "row": 1918,
+        "col": 493,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.21793276071548462,
+        "ndvi_after": -0.22055014967918396,
+        "delta_ndvi": -0.002617388963699341,
+        "delta_ndwi": -0.015282124280929565,
+        "brightness_after": 0.08198856562376022,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.097593,
+          -7.539649
+        ]
+      },
+      "properties": {
+        "point_id": 139,
+        "row": 1920,
+        "col": 527,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.336763858795166,
+        "ndvi_after": -0.22021502256393433,
+        "delta_ndvi": 0.11654883623123169,
+        "delta_ndwi": -0.14976704120635986,
+        "brightness_after": 0.08710068464279175,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.072065,
+          -7.54517
+        ]
+      },
+      "properties": {
+        "point_id": 140,
+        "row": 1982,
+        "col": 243,
+        "stratum": "water",
+        "role": "diagnostic",
+        "label": "water",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "badan air (NDWI/SCL)",
+        "ndvi_before": -0.17923499643802643,
+        "ndvi_after": -0.12075870484113693,
+        "delta_ndvi": 0.058476291596889496,
+        "delta_ndwi": -0.16434453427791595,
+        "brightness_after": 0.09390678256750107,
+        "loss_score": null,
+        "scl_after": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.09175,
+          -7.481496
+        ]
+      },
+      "properties": {
+        "point_id": 141,
+        "row": 1267,
+        "col": 462,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.2540852427482605,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.094177,
+          -7.481317
+        ]
+      },
+      "properties": {
+        "point_id": 142,
+        "row": 1265,
+        "col": 489,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.297463059425354,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.212556,
+          -7.451392
+        ]
+      },
+      "properties": {
+        "point_id": 143,
+        "row": 929,
+        "col": 1806,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.8169013857841492,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.160422,
+          -7.481585
+        ]
+      },
+      "properties": {
+        "point_id": 144,
+        "row": 1268,
+        "col": 1226,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.8186855912208557,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.222084,
+          -7.509282
+        ]
+      },
+      "properties": {
+        "point_id": 145,
+        "row": 1579,
+        "col": 1912,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.4921170771121979,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.129502,
+          -7.518811
+        ]
+      },
+      "properties": {
+        "point_id": 146,
+        "row": 1686,
+        "col": 882,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.6529225707054138,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.217769,
+          -7.382448
+        ]
+      },
+      "properties": {
+        "point_id": 147,
+        "row": 155,
+        "col": 1864,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.7725455164909363,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.222353,
+          -7.383874
+        ]
+      },
+      "properties": {
+        "point_id": 148,
+        "row": 171,
+        "col": 1915,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.8524927496910095,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.09211,
+          -7.480516
+        ]
+      },
+      "properties": {
+        "point_id": 149,
+        "row": 1256,
+        "col": 466,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.23412075638771057,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.092469,
+          -7.478735
+        ]
+      },
+      "properties": {
+        "point_id": 150,
+        "row": 1236,
+        "col": 470,
+        "stratum": "cloud",
+        "role": "diagnostic",
+        "label": "not_assessable",
+        "label_source": "rule",
+        "confidence": "high",
+        "note": "piksel tidak valid (NaN/di luar AOI)",
+        "ndvi_before": 0.8420854210853577,
+        "ndvi_after": null,
+        "delta_ndvi": null,
+        "delta_ndwi": null,
+        "brightness_after": null,
+        "loss_score": null,
+        "scl_after": 8
+      }
+    }
+  ]
+}

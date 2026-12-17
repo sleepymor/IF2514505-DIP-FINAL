@@ -1,0 +1,11 @@
+metric,value
+mcnemar_point,"{""b"": 25, ""c"": 9, ""statistic"": 6.617647058823529, ""p_value"": 0.010097314647507216, ""significant_5pct"": true}"
+iou_between_methods,0.496789
+dice_between_methods,0.663807
+agreement_percent,96.982088
+area_otsu_ha,2170.093091
+area_adaptive_ha,1286.159334
+area_difference_ha,883.933756
+area_difference_pct,68.726614
+point_accuracy_otsu,0.784615
+point_accuracy_adaptive,0.661538

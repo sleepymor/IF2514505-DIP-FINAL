@@ -1,0 +1,5 @@
+stratum,label,N_pixels,n_points,n_cleared,p_cleared,area_ha,weight
+stable,Stabil (loss = 0),2229417,30,0,0.0,0.0,0.584861
+weak,Perubahan lemah (0 < loss < 0.20),1353341,30,1,0.033333,451.355577,0.355033
+moderate,Perubahan sedang (0.20–0.40),136208,35,12,0.342857,467.249286,0.035733
+strong,Perubahan kuat (loss >= 0.40),92908,35,28,0.8,743.662576,0.024373
